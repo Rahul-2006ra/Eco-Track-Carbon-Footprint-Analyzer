@@ -6,6 +6,8 @@
 
 ## 📌 About the Project
 
+🔗Demo link -  https://rahul-2006ra.github.io/Eco-Track-Carbon-Footprint-Analyzer/
+
 EcoTrack is a full-stack web application that helps individuals measure, visualize, and reduce their personal carbon footprint. Users enter their daily habits — travel, electricity, cooking gas, waste, and water — and the app calculates their CO₂ emissions, scores their eco-impact, compares them to global averages, and provides a personalized action plan.
 
 **Who it helps:** Anyone curious about their environmental impact — students, professionals, sustainability advocates, and hackathon judges.
